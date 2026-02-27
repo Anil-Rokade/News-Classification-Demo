@@ -1,0 +1,13 @@
+{
+  "classes": [
+    "BUSINESS",
+    "ENTERTAINMENT",
+    "HEALTH",
+    "NATION",
+    "SCIENCE",
+    "SPORTS",
+    "TECHNOLOGY",
+    "WORLD"
+  ],
+  "num_classes": 8
+}
